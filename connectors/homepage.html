@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="homepage.css">
+</head>
+<script>
+     function openNav(){
+     document.getElementById("navbar").classList.add("active");
+     }
+     function closeNav(){
+      document.getElementById("navbar").classList.remove("active");
+     }
+    
+</script>
+<script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+<body>
+    <section class="home">
+          <header>
+            <h1 class="space">Welcome!</h1>
+            <nav class="navbar" id="navbar">
+               <span class="close-btn" onclick="closeNav()">x</span>
+                <a onclick="show('about')">About</a>
+                <a onclick="show('Skills')">Skills</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+             <div class="hamburger" onclick="openNav()">&#9776;</div>
+          </header>
+        
+
+        
+    
+    
+      <div class="divpractice">
+        <div class="div1">
+            <h1 class="slideup">Hi, I'm Mike</h1>
+            <h3 class="slideup delay1">Frontend Developer.</h4><BR></BR>
+
+             <h5 class="slideup delay2">
+                I build exceptional digital experiences that are fast,<BR></BR>
+                accessible, and visually appealing. Let's create something amazing together <BR></BR>
+                fundamentally building something unique, focusing on curating digital masterpieces for you.
+              </h5>
+              
+              <div class="button slideup delay3">
+                <a href="Hire.html">
+                  <button class="divbutton">Hire Me</button>
+                </a>
+                
+                <a href="works.html">
+                  <button class="divbutton">View Work</button>
+                </a>
+
+              </div>
+
+              
+              
+                
+                
+
+                <div id="about" class="box">I build something unique, focusing on curating digital masterpieces for you.</div>
+                <div id="Skills" class="box">Operating HTML and css professionally</div>
+                
+        </div>
+        
+
+         <div class="div2">
+          <img src="image222.png" alt="">
+         </div>
+        
+
+        
+        
+      </div>
+    </section>
+
+    <section class="about">
+       <h2>About Me</h2><BR></BR>
+
+      
+        <p >
+        
+          I am a front-end developer based in Port-Harcourt. 
+          I build simple, fast and responsive Websites with HTML,CSS & JavaScript.
+          I love clean designs and make things work on mobile, ensuring that clients 
+          always stay satisfied.
+       </p>
+      
+     
+    </section>
+
+  <section id="works">
+    <h2>My Work</h2>
+    <div class="work-box">
+     <div class="project" onclick="togglePop('p1')">
+      <b>Safety Boot Store</b>
+      <p>Business websites</p>
+      <div id="p1" class="pop">A simple e-commerce page for safety boots with WhatsApp order button. Built with  HTML & CSS responsive layout.</div>
+     </div>
+
+      <div class="project" onclick="togglePop('p2')">
+        <b>Personal Portfolio</b>
+        <p>Portfolio site</p>
+        <div id="p2" class="pop">My first Portfolio with 2 sections, smooth scroll and pop-up boxes. Shows my skills and contact form.</div>
+      
+      </div>
+  
+      <div class="project" onclick="togglePop('p3')">
+        <b>Quick Bites</b>
+        <p>Food order UI</p>
+        <div id="p3" class="pop">A food order landing page with product cards, buy now buttons and cart icon in header.</div>
+      
+      </div>
+    </div>
+
+    
+  </section>
+
+    <script>
+        function show(id){
+          document.querySelectorAll('.box').forEach(b => b.classList.remove('active'));
+          document.getElementById(id).classList.add('active');
+        }
+    </script>
+
+
+    <section>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{background-color:#bbbaba ; box-shadow: #333;}
+    .myForm{width: 310px;height:370px;color: white;padding: 10px;border-radius: 8px;background-color: rgb(37, 34, 34);box-shadow: 0 0 10px rgba(0,0,0,0.1);margin-left: 400px;margin-top: 70px;}
+    .myForm input,.myForm textarea{width: 90.5%;padding: 10px;margin: 8px 0;border: 1px solid;border-radius: 5px;}
+    .myForm button{width: 90.5%;padding: 10px;background: black;color: yellow;border: none;border-radius: 5px;cursor: pointer;}
+    .myForm button:hover{background: #333;}
+
+
+</style>
+<body>
+    <div id="Contact" class="content">
+    
+        
+        <form class="myForm">
+            <h3>Contact Us</h3>
+          <input type="text" placeholder="Your Name" required >
+          <input type="tel" placeholder="Your Whatsapp Number" required>
+          <textarea rows="3" placeholder="Your Message" required></textarea>
+          <button type="submit">Submit</button>
+          
+        </form>
+    </div>
+</body>
+</html> 
+
+    </section>
+        
+        <footer class="our">
+          <h3 class="ok">copyright 2026 - Built with HTML & CSS.</h3>
+        </footer>
+   
+    
+</body>
+</html>

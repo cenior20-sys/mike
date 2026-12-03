@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        background: #0f0f0f;
+        color: white;
+        padding: 40px 20px;
+        margin: 0;
+    }
+    h1{
+        color: #6c8bff;
+        text-align: center;
+        font-size: 45px;
+    }
+    .subtitle{
+        text-align: center;
+        opacity: 0.7;
+        margin-bottom: 40px;
+    }
+    .works-container{
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+        gap: 20px;
+        max-width: 1000px;
+        margin: auto;
+    }
+    .work-card{
+        background: #1c1c1c;
+        border-radius: 15px;
+        padding: 20px;
+        transition: 0.3s;
+    }
+    .work-card:hover{
+        transform: translateY(-5px);
+        background: #232323;
+    }
+    .work-card img{
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px;
+        background: #333;
+
+    }
+    .work-card h3{
+        margin: 15px 0 5px 0;
+    }
+    .work-card p{
+        opacity: 0.6;
+        font-size: 14px;
+    }
+    .work-card a{
+        display: inline-block;
+        margin-top: 10px;
+        padding: 8px 15px;
+        background: #c7c8ff;
+        color: #000;
+        text-decoration: none;
+        border: 20px;
+        font-size: 14px;
+    }
+    /* .back-btn{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        margin-top: 40px;
+        color: #c7c8ff;
+        text-decoration: none;
+        padding: 10px;
+        border-radius: 30px;
+        background-color: blue;
+        cursor: pointer;
+        width: 15%;
+        margin-left: 500px;
+        
+
+    } */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+<body>
+ <section>
+    <h1>My Works</h1>
+    <p class="subtitle">Here are some projects i've built</p>
+    <div class="works-container">
+        <div class="work-card">
+            <img src="images boot.png" alt="project 1">
+            <h3>Boot Store E-commerce</h3>
+            <p>Full e-commerce website with cart functionality built with HTML,CSS and JavaScript.</p>
+            <a href="">View Project</a>
+        </div>
+
+        <div class="work-card">
+            <img src="image ship.png" alt="project 2">
+            <h3>Food Store E-commerce page</h3>
+            <p>Responsive landing page for a business with modern U.I.</p>
+            <a href="">View Project</a>
+        </div>
+
+        <div class="work-card">
+            <img src="images port.png" alt="project 3">
+            <h3>Portfolio Website</h3>
+            <p>Personal portfolio website like this one.</p>
+            <a href="homepage.html">View Project</a>
+        </div>
+    </div>
+
+    <!-- <a class="back-btn" href="src\component\nav.tsx">Back to Home</a> -->
+ <section>
+    
+</body>
+</html>
